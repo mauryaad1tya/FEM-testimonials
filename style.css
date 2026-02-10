@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(237, 242, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Barlow Semi Condensed';
+}
+
+.container{
+    width: 1200px;
+    height: 540px;
+    position: relative;
+    left: 60px;
+    top: 10px;
+}
+
+.first{
+    height: 280px;
+    width: 500px;
+    border-radius: 10px;
+    background-color: rgb(115, 63, 200);
+    position: relative;
+    top: 2px;
+    left: 10px;
+     box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.295);
+}
+
+.daniel{
+    border: 1px white solid;
+    border-radius: 50%;
+    margin: 30px;
+    width: 30px;
+}
+
+.quote{
+    margin: -31px 0px 0 165px;
+}
+
+.topText{
+    color: rgb(246, 232, 255);
+    margin: -23px 30px;
+    font-size: larger;
+}
+
+.bottomText{
+    font-size: 12px;
+    margin: 40px 30px 0 30px;
+    color: rgb(199, 168, 236);
+    line-height: 18px;
+}
+
+.topText1{
+    color: rgb(83, 92, 100);
+    margin: 23px 30px 0px 30px;
+    font-size: larger;
+    font-weight: 700;
+}
+
+.bottomText1{
+    font-size: 12px;
+    margin: 15px 30px 0 28px;
+    color: gray;
+    line-height: 18px;
+    font-weight: 500;
+}
+.second{
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: white;
+    position: relative;
+    top: 30px;
+    left: 10px;
+     box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.295);
+}
+
+.john{
+    border: 1px white solid;
+    border-radius: 50%;
+    margin: 30px;
+    width: 30px;
+}
+
+
+.user{
+    margin: -68px 0 0 74px;
+}
+
+.name{
+    color: gray;
+    line-height: 20px;
+}
+.status{
+    font-size: small;
+    color: gray;
+    
+}
+
+.topText2{
+    color: white;
+    margin: 23px 30px 0px 30px;
+    font-size: larger;
+    font-weight: 500;
+}
+
+.bottomText2{
+    font-size: 12px;
+    margin: 15px 30px 0 28px;
+    color: gray;
+    line-height: 18px;
+    font-weight: 500;
+}
+
+.third{
+    height: 280px;
+    width: 260px;
+    border-radius: 10px;
+    background-color: rgb(73, 85, 107);
+    position: relative;
+    top: -528px;
+    left: 550px;
+     box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.295);
+}
+
+.jean{
+    border: 1px white solid;
+    border-radius: 50%;
+    margin: 30px;
+    width: 30px;
+}
+
+.topText4{
+    color: rgb(188, 192, 199);
+    margin: 20px 30px;
+    font-size: larger;
+}
+
+.bottomText4{
+    font-size: 12px;
+    margin: -10px 30px 0 28px;
+    color: rgb(213, 203, 203);
+    line-height: 18px;
+}
+
+.fourth{
+    height: 250px;
+    width: 510px;
+    border-radius: 10px;
+    background-color: rgb(25, 31, 45);
+    position: relative;
+    top: -498px;
+    left: 300px;
+     box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.295);
+}
+
+.patrick{
+    border: 1px white solid;
+    border-radius: 50%;
+    margin: 30px;
+    width: 30px;
+}
+
+.fifth{
+    height: 560px;
+    width: 240px;
+    border-radius: 10px;
+    background-color: white;
+    position: relative;
+    top: -1057px;
+    left: 848px;
+    box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.295);
+}
+
+.kira{
+    border: 1px white solid;
+    border-radius: 50%;
+    margin: 30px;
+    width: 30px;
+}
+
+.topText3{
+    color: rgb(79, 85, 103);
+    margin: 20px 30px;
+    font-size: larger;
+    font-weight: 600;
+}
+
+.bottomText3{
+    font-size: 12px;
+    margin: -10px 30px 0 28px;
+    color: rgb(166, 167, 173);
+    line-height: 18px;
+    font-weight: 500;
+}
